@@ -1,0 +1,6 @@
+{
+  "name": "PORTFOLIO.",
+  "description": "Minimalist Swiss-inspired creative designer portfolio showcasing UI/UX design, web design, mobile apps, and brand identity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

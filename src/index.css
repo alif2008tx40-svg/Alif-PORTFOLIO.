@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", "Manrope", system-ui, -apple-system, sans-serif;
+
+  --color-ink: #101010;
+  --color-muted: #777777;
+  --color-line: #d5d5d5;
+  --color-surface: #f5f5f5;
+  --color-obsidian: #0b0b0b;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #ffffff;
+    color: #101010;
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: #ffffff;
+    color: #101010;
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible {
+    outline: 2px solid #101010;
+    outline-offset: 2px;
+  }
+
+  .dark-focus:focus-visible {
+    outline-color: #ffffff;
+  }
+}
+
+/* Soft radial-edge fade so the monochrome studio portrait blends seamlessly into pure white */
+.portrait-mask {
+  mask-image: linear-gradient(to bottom, transparent 0%, #000000 8%, #000000 86%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000000 8%, #000000 86%, transparent 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
